@@ -58,7 +58,7 @@ def discusion_solucion(sist, k=k, resol=True) :
         pprint("Discusión y resolución por Gauss:")
         solucion_md.append("**Discusión y resolución por Gauss** ")
         solucion_md.append("Escalonando la matriz ampliada tenemos:")
-        solucion_md.append(r"$A = {} \thicksim {}= A^*$.".format(latex(AA),latex(AAs)).replace('[','(').replace(']',')'))
+        solucion_md.append(r"$A^* = {} \thicksim {}$.".format(latex(AA),latex(AAs)).replace('[','(').replace(']',')'))
         solucion_md.append("De los valores de la última fila podemos concluir:")
  
         solucion_latex = r"\textbf{Discusión y resolución por Gauss:} Escalonando la matriz ampliada tenemos\\"
@@ -176,7 +176,7 @@ def discusion_solucion(sist, k=k, resol=True) :
                 pprint("Por Cramer:")
                 sol=[]
                 solucion_latex += r" \\ Por Cramer: \begin{itemize}"
-                txt_md += "\n"+r"**Por Cramer**"
+                txt_md += r"\n"+r"**Por Cramer**"
                 for i, var in enumerate([x,y,z]):
                     #print("columna"+latex(i))
                     AA.col_swap(i,3)
